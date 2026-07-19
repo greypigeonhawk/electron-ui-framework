@@ -1,0 +1,41 @@
+.fileRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.fileName {
+  flex: 1;
+  min-width: 0;
+  color: var(--text-primary) !important;
+  font-size: 12px;
+}
+
+.noFile {
+  color: var(--text-secondary) !important;
+  font-size: 12px;
+}
+
+.videoGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.switchLabel {
+  color: var(--text-primary) !important;
+  font-size: 12px;
+}
+
+.gradientGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

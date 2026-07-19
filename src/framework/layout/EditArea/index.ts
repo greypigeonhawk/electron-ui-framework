@@ -1,0 +1,1 @@
+export { TerminalPlaceholder } from "./EditArea";

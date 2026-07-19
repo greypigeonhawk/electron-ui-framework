@@ -1,0 +1,6 @@
+.showArea {
+  flex: 1;
+  padding: 24px;
+  overflow: auto;
+  background: var(--center-bg-transparent, var(--center-bg));
+}

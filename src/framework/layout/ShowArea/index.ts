@@ -1,0 +1,1 @@
+export { ShowArea } from "./ShowArea";

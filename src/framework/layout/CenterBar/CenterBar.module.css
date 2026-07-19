@@ -1,0 +1,12 @@
+.centerBar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.editAreaWrapper {
+  height: 100%;
+  background: #1a1a1a;
+  overflow: auto;
+}

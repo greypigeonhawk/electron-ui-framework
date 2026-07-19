@@ -1,0 +1,15 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  color: var(--text-primary) !important;
+  margin: 0 !important;
+}
+
+.description {
+  color: var(--text-secondary) !important;
+  font-size: 14px;
+}

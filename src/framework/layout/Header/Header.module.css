@@ -1,0 +1,71 @@
+.header {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  background: var(--header-bg-transparent, var(--header-bg));
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+.windowButtons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 14px;
+  -webkit-app-region: no-drag;
+}
+
+.windowButton {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.1s;
+}
+
+.windowButton:hover {
+  opacity: 1;
+}
+
+.close {
+  background: #e81123;
+}
+
+.close:hover {
+  background: #f1707a;
+}
+
+.minimize {
+  background: #f0ad4e;
+}
+
+.minimize:hover {
+  background: #f5c77e;
+}
+
+.maximize {
+  background: #28a745;
+}
+
+.maximize:hover {
+  background: #5dd475;
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.actions {
+  width: 138px;
+  flex-shrink: 0;
+}

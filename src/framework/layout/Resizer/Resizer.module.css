@@ -1,0 +1,23 @@
+.vertical {
+  width: 4px;
+  cursor: col-resize;
+  background: transparent;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.vertical:hover {
+  background: var(--accent-color);
+}
+
+.horizontal {
+  height: 4px;
+  cursor: row-resize;
+  background: transparent;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.horizontal:hover {
+  background: var(--accent-color);
+}
